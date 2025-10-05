@@ -1,0 +1,90 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: darkmagenta;
+}
+#divyellow {
+  width: 50%;
+  height: 100%;
+  background-color: gold;
+  position: absolute;
+  border: inset 1rem gold;
+}
+#userH {
+  color: white;
+  position: absolute;
+  left: 14rem;
+  top: 13rem;
+  font-weight: 500;
+  font-size: 4rem;
+}
+#profileH {
+  color: white;
+  position: absolute;
+  left: 14rem;
+  top: 17rem;
+  font-weight: 500;
+  font-size: 4rem;
+}
+#forH {
+  color: white;
+  position: absolute;
+  left: 14rem;
+  top: 21rem;
+  font-weight: 500;
+  font-size: 4rem;
+}
+#iceH {
+  color: white;
+  position: absolute;
+  left: 14rem;
+  top: 25rem;
+  font-weight: 500;
+  font-size: 4rem;
+}
+
+#form-ice {
+  width: 45rem;
+  height: 30rem;
+  background-color: white;
+  border-radius: 6rem;
+  border-bottom-left-radius: 15rem;
+  border-top-right-radius: 15rem;
+  top: 10rem;
+  position: absolute;
+  left: 40rem;
+  color: darkmagenta;
+}
+#in {
+  border: 0;
+  width: 28rem;
+  height: 3rem;
+  border-radius: 2rem;
+  background-color: darkmagenta;
+  text-align: center;
+  color: gold;
+  font-size: 1.5rem;
+  font-weight: lighter;
+  position: absolute;
+  left: 7rem;
+  box-shadow: 8px 8px 8px darkmagenta;
+}
+h4 {
+  color: darkmagenta;
+  font-weight: 500;
+  position: absolute;
+  top: 23rem;
+  left: 8rem;
+  font-size: 1.2rem;
+}
+#reg {
+  border: 0;
+  width: 15rem;
+  height: 4rem;
+  background-color: goldenrod;
+  color: darkmagenta;
+  border-radius: 5rem;
+  font-size: 1rem;
+  position: absolute;
+  left: 20rem;
+  top: 23rem;
+}
